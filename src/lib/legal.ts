@@ -8,14 +8,14 @@
  */
 
 export const COMPANY = {
-  name: "André Bruns",
+  name: "Henry Noah Bruns",
+  brand: "CreatorClick",
   street: "Geschwister-Scholl-Str. 41",
   city: "28844 Weyhe, Leeste",
   country: { en: "Germany", de: "Deutschland" },
   phone: { en: "On request", de: "Auf Anfrage" },
   email: "partners@creator-click.com",
-  vatId: "DE326580918",
-  form: { en: "Small business (Kleingewerbe)", de: "Kleingewerbe" },
+  form: { en: "Sole proprietorship (Einzelunternehmen)", de: "Einzelunternehmen" },
 } as const;
 
 export type Lang = "en" | "de";
@@ -40,7 +40,7 @@ const imprintEn: Doc = {
     { kind: "h", text: "Service provider" },
     {
       kind: "address",
-      lines: [COMPANY.name, COMPANY.street, COMPANY.city, COMPANY.country.en],
+      lines: [COMPANY.name, COMPANY.brand, COMPANY.street, COMPANY.city, COMPANY.country.en],
     },
     { kind: "h", text: "Contact" },
     {
@@ -54,7 +54,6 @@ const imprintEn: Doc = {
     {
       kind: "rows",
       rows: [
-        ["VAT identification number (§ 27 a UStG)", COMPANY.vatId],
         ["Business form", COMPANY.form.en],
       ],
     },
@@ -63,10 +62,10 @@ const imprintEn: Doc = {
       kind: "address",
       lines: [COMPANY.name, COMPANY.street, COMPANY.city, COMPANY.country.en],
     },
-    { kind: "h", text: "Online dispute resolution" },
+    { kind: "h", text: "Consumer dispute resolution" },
     {
       kind: "p",
-      text: "The European Commission provides a platform for online dispute resolution at https://ec.europa.eu/consumers/odr/. We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board.",
+      text: "We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board.",
     },
     { kind: "h", text: "Liability for content and links" },
     {
@@ -88,7 +87,7 @@ const imprintDe: Doc = {
     { kind: "h", text: "Diensteanbieter" },
     {
       kind: "address",
-      lines: [COMPANY.name, COMPANY.street, COMPANY.city, COMPANY.country.de],
+      lines: [COMPANY.name, COMPANY.brand, COMPANY.street, COMPANY.city, COMPANY.country.de],
     },
     { kind: "h", text: "Kontakt" },
     {
@@ -102,7 +101,6 @@ const imprintDe: Doc = {
     {
       kind: "rows",
       rows: [
-        ["Umsatzsteuer-Identifikationsnummer (§ 27 a UStG)", COMPANY.vatId],
         ["Unternehmensform", COMPANY.form.de],
       ],
     },
@@ -111,10 +109,10 @@ const imprintDe: Doc = {
       kind: "address",
       lines: [COMPANY.name, COMPANY.street, COMPANY.city, COMPANY.country.de],
     },
-    { kind: "h", text: "Online-Streitbeilegung" },
+    { kind: "h", text: "Verbraucherstreitbeilegung" },
     {
       kind: "p",
-      text: "Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung bereit: https://ec.europa.eu/consumers/odr/. Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.",
+      text: "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.",
     },
     { kind: "h", text: "Haftung für Inhalte und Links" },
     {
@@ -140,7 +138,7 @@ const privacyEn: Doc = {
     { kind: "h", text: "Controller" },
     {
       kind: "address",
-      lines: [COMPANY.name, COMPANY.street, COMPANY.city, COMPANY.country.en, COMPANY.email],
+      lines: [COMPANY.name, COMPANY.brand, COMPANY.street, COMPANY.city, COMPANY.country.en, COMPANY.email],
     },
     { kind: "h", text: "In short" },
     {
@@ -213,7 +211,7 @@ const privacyDe: Doc = {
     { kind: "h", text: "Verantwortlicher" },
     {
       kind: "address",
-      lines: [COMPANY.name, COMPANY.street, COMPANY.city, COMPANY.country.de, COMPANY.email],
+      lines: [COMPANY.name, COMPANY.brand, COMPANY.street, COMPANY.city, COMPANY.country.de, COMPANY.email],
     },
     { kind: "h", text: "Kurz gefasst" },
     {
