@@ -4,7 +4,9 @@
  * The privacy text describes what this site actually does: static hosting on
  * GitHub Pages, self-hosted fonts (no Google Fonts request at runtime), one
  * application form posting to Make.com, and a single localStorage key for the
- * language toggle. Keep it in sync if any of that changes.
+ * language toggle. It also covers our own outreach emails to creators (sources,
+ * storage in Google Sheets, deletion after six months). Keep it in sync if any
+ * of that changes.
  */
 
 export const COMPANY = {
@@ -148,6 +150,7 @@ const privacyEn: Doc = {
         "Fonts are served from this site itself — no request is made to Google Fonts.",
         "The only data you actively send us is the partnership application form.",
         "One browser storage entry is used, and only to remember your language choice on the legal pages.",
+        "If we wrote to you first, the section “When we contact creators first” explains where we got your address and how to stop it.",
       ],
     },
     { kind: "h", text: "Hosting and server logs" },
@@ -173,6 +176,27 @@ const privacyEn: Doc = {
     {
       kind: "p",
       text: "If you write to us directly, we process your address and the content of your message to answer it. Legal basis: Art. 6 (1) (b) and (f) GDPR.",
+    },
+    { kind: "h", text: "When we contact creators first" },
+    {
+      kind: "p",
+      text: "We sometimes email creators we have not been in touch with before, to suggest a partnership. For this we process your name or creator name, the link to your public profile, your approximate follower count, the topics of your content, your country, your contact email address, and notes on our correspondence (when we wrote and whether you replied).",
+    },
+    {
+      kind: "p",
+      text: "This data comes from publicly accessible sources: your social media profiles, the pages linked there, your own website, or public creator directories. If you want to know exactly where we found your address, just ask us.",
+    },
+    {
+      kind: "p",
+      text: "The legal basis is Art. 6 (1) (f) GDPR. Our legitimate interest is to offer our services to creators who publish a contact address. We do not sell this data. It is received only by the services we use for this purpose: our email provider and Google Sheets, where we keep our contact list (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). Google may also process data in the USA; Google LLC participates in the EU-U.S. Data Privacy Framework.",
+    },
+    {
+      kind: "p",
+      text: "If no partnership comes about, we delete this data no later than six months after our last email. If you ask us not to contact you again, we delete it straight away and keep only your email address on a block list, so that we do not write to you again.",
+    },
+    {
+      kind: "p",
+      text: "Your right to object: you can object to this use of your data at any time, free of charge and without giving reasons (Art. 21 (2) GDPR). Replying \"no\" to our email or writing to " + COMPANY.email + " is enough.",
     },
     { kind: "h", text: "Browser storage" },
     {
@@ -221,6 +245,7 @@ const privacyDe: Doc = {
         "Schriftarten werden von dieser Website selbst ausgeliefert — es erfolgt keine Anfrage an Google Fonts.",
         "Aktiv übermitteln Sie uns nur die Daten aus dem Bewerbungsformular.",
         "Ein einziger Eintrag im Browserspeicher merkt sich Ihre Sprachwahl auf den Rechtsseiten.",
+        "Haben wir Sie zuerst angeschrieben, steht im Abschnitt „Wenn wir Creator von uns aus anschreiben“, woher wir Ihre Adresse haben und wie Sie widersprechen.",
       ],
     },
     { kind: "h", text: "Hosting und Server-Logfiles" },
@@ -246,6 +271,27 @@ const privacyDe: Doc = {
     {
       kind: "p",
       text: "Wenn Sie uns direkt schreiben, verarbeiten wir Ihre Adresse und den Inhalt Ihrer Nachricht zur Beantwortung. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO.",
+    },
+    { kind: "h", text: "Wenn wir Creator von uns aus anschreiben" },
+    {
+      kind: "p",
+      text: "Wir schreiben gelegentlich Creator per E-Mail an, mit denen wir noch keinen Kontakt hatten, um eine Zusammenarbeit vorzuschlagen. Dafür verarbeiten wir Ihren Namen oder Creator-Namen, den Link zu Ihrem öffentlichen Profil, Ihre ungefähre Followerzahl, die Themen Ihrer Inhalte, Ihr Land, Ihre Kontakt-E-Mail-Adresse sowie Notizen zum Schriftwechsel (wann wir geschrieben haben und ob Sie geantwortet haben).",
+    },
+    {
+      kind: "p",
+      text: "Diese Daten stammen aus öffentlich zugänglichen Quellen: Ihren Social-Media-Profilen, den dort verlinkten Seiten, Ihrer eigenen Website oder öffentlichen Creator-Verzeichnissen. Wenn Sie genau wissen möchten, wo wir Ihre Adresse gefunden haben, fragen Sie uns einfach.",
+    },
+    {
+      kind: "p",
+      text: "Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse besteht darin, unsere Leistungen Creatorn anzubieten, die eine Kontaktadresse veröffentlichen. Wir verkaufen diese Daten nicht. Empfänger sind nur die Dienste, die wir dafür einsetzen: unser E-Mail-Anbieter und Google Sheets, wo wir unsere Kontaktliste führen (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Google kann Daten auch in den USA verarbeiten; die Google LLC nimmt am EU-U.S. Data Privacy Framework teil.",
+    },
+    {
+      kind: "p",
+      text: "Kommt keine Zusammenarbeit zustande, löschen wir diese Daten spätestens sechs Monate nach unserer letzten E-Mail. Möchten Sie nicht mehr kontaktiert werden, löschen wir sie sofort und behalten nur Ihre E-Mail-Adresse auf einer Sperrliste, damit wir Ihnen nicht erneut schreiben.",
+    },
+    {
+      kind: "p",
+      text: "Ihr Widerspruchsrecht: Sie können dieser Nutzung Ihrer Daten jederzeit kostenlos und ohne Angabe von Gründen widersprechen (Art. 21 Abs. 2 DSGVO). Es genügt, auf unsere E-Mail mit „no“ oder „nein“ zu antworten oder an " + COMPANY.email + " zu schreiben.",
     },
     { kind: "h", text: "Browserspeicher" },
     {
